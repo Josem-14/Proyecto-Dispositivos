@@ -1,0 +1,16 @@
+# Build
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs, editor temp files
+*.log
+*.swp

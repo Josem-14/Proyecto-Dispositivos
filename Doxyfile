@@ -1,0 +1,7 @@
+PROJECT_NAME           = "Proyecto Dispositivos Inteligentes"
+OUTPUT_DIRECTORY       = docs
+RECURSIVE              = YES
+INPUT                  = include src main.cpp
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+QUIET                  = YES
